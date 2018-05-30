@@ -1,3 +1,0 @@
-- Database entity names are validated, allowing alpha numeric characters and '_' and '-' only. It's likely that this is too stringent and sooner or later someone will hit this wall.
-  - Proposed solution: allow all characters except for those that pose an SQL injection risk.
-- The database structure hash query may be sensitive to Postgres updates, either breaking or missing new parts.
